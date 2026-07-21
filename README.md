@@ -8,7 +8,7 @@ Built with **Node.js, Express, TypeScript, Prisma, PostgreSQL, and Stripe**.
 
 ## 👨‍💻 Author
 
-**Md. Nazmul Hossen**
+**Konkon Mallick**
 
 ## 🚀 Live Links
 
@@ -16,9 +16,9 @@ Built with **Node.js, Express, TypeScript, Prisma, PostgreSQL, and Stripe**.
 
 [![Live Backend API](https://img.shields.io/badge/Live_API-EcoSpark_Hub_Server-blueviolet?style=for-the-badge&logo=vercel)](https://ecosoark-hub.vercel.app/)
 
-[![Frontend Repo](https://img.shields.io/badge/Frontend_Repo-GitHub-000?style=for-the-badge&logo=github)](https://github.com/nazmulxdev/EcoSpark-Hub-Frontend-)
+[![Frontend Repo](https://img.shields.io/badge/Frontend_Repo-GitHub-000?style=for-the-badge&logo=github)](https://github.com/kankon12/ecospark-fontent)
 
-[![Backend Repo](https://img.shields.io/badge/Backend_Repo-GitHub-333?style=for-the-badge&logo=github)](https://github.com/nazmulxdev/EcoSpark-Hub)
+[![Backend Repo](https://img.shields.io/badge/Backend_Repo-GitHub-333?style=for-the-badge&logo=github)](https://github.com/kankon12/foodbazar-Backend)
 
 ---
 
