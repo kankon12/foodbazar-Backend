@@ -3,7 +3,7 @@ import catchAsync from "../../shared/CatchAsync";
 import AppResponse from "../../shared/AppResponse";
 import status from "http-status";
 import { commentService } from "./comment.service";
-
+// create comment
 const createComment = catchAsync(async (req: Request, res: Response) => {
   const userId = req.user?.id as string;
   const result = await commentService.createComment(userId, req.body);
@@ -15,7 +15,7 @@ const createComment = catchAsync(async (req: Request, res: Response) => {
     data: result,
   });
 });
-
+///comment id
 const getCommentsByIdeaId = catchAsync(async (req: Request, res: Response) => {
   const ideaId = req.params.ideaId as string;
   const result = await commentService.getCommentsByIdeaId(ideaId);
@@ -27,7 +27,7 @@ const getCommentsByIdeaId = catchAsync(async (req: Request, res: Response) => {
     data: result,
   });
 });
-
+// update comment
 const updateComment = catchAsync(async (req: Request, res: Response) => {
   const userId = req.user?.id as string;
   const commentId = req.params.commentId as string;
@@ -40,7 +40,7 @@ const updateComment = catchAsync(async (req: Request, res: Response) => {
     data: result,
   });
 });
-
+//delete comment
 const deleteComment = catchAsync(async (req: Request, res: Response) => {
   const userId = req.user?.id as string;
   const commentId = req.params.commentId as string;
